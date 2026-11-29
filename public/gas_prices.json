@@ -1,5 +1,5 @@
 {
-  "updatedAt": "28-Nov-2026 02:39 PM",
+  "updatedAt": "28-Nov-2026 09:01 PM",
   "source": "GasBuddy",
   "isLiveData": true,
   "rows": [
@@ -107,7 +107,7 @@
     },
     {
       "name": "Wawa",
-      "price": "$3.93",
+      "price": "$3.89",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
       "url": "https://www.gasbuddy.com/station/210827"
     }
