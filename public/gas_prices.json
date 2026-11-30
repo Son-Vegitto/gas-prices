@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29-Nov-2026 09:46 PM",
+  "updatedAt": "30-Nov-2026 07:54 PM",
   "source": "GasBuddy",
   "isLiveData": true,
   "rows": [
@@ -32,12 +32,6 @@
       "price": "$3.39",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/racetrack.png",
       "url": "https://www.gasbuddy.com/station/26764"
-    },
-    {
-      "name": "Racetrack",
-      "price": "$3.39",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/racetrack.png",
-      "url": "https://www.gasbuddy.com/station/33714"
     },
     {
       "name": "Speedway",
@@ -101,7 +95,7 @@
     },
     {
       "name": "Speedway",
-      "price": "$3.85",
+      "price": "$3.89",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/speedway.png",
       "url": "https://www.gasbuddy.com/station/19659"
     },
@@ -110,6 +104,12 @@
       "price": "$3.93",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
       "url": "https://www.gasbuddy.com/station/210827"
+    },
+    {
+      "name": "Racetrack",
+      "price": "N/A",
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/racetrack.png",
+      "url": "https://www.gasbuddy.com/station/33714"
     }
   ]
 }
