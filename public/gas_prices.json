@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29-Nov-2026 03:00 PM",
+  "updatedAt": "29-Nov-2026 09:46 PM",
   "source": "GasBuddy",
   "isLiveData": true,
   "rows": [
@@ -88,6 +88,12 @@
       "url": "https://www.gasbuddy.com/station/31737"
     },
     {
+      "name": "Lukoil",
+      "price": "$3.79",
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/lukoil.png",
+      "url": "https://www.gasbuddy.com/station/7072"
+    },
+    {
       "name": "Wawa",
       "price": "$3.83",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
@@ -98,12 +104,6 @@
       "price": "$3.85",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/speedway.png",
       "url": "https://www.gasbuddy.com/station/19659"
-    },
-    {
-      "name": "Lukoil",
-      "price": "$3.85",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/lukoil.png",
-      "url": "https://www.gasbuddy.com/station/7072"
     },
     {
       "name": "Wawa",
