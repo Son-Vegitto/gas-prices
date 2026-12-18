@@ -1,11 +1,11 @@
 {
-  "updatedAt": "17-Dec-2026 07:19 PM",
+  "updatedAt": "18-Dec-2026 12:37 PM",
   "source": "GasBuddy",
   "isLiveData": true,
   "rows": [
     {
       "name": "BJs",
-      "price": "$3.27",
+      "price": "$3.21",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/bjs.png",
       "url": "https://www.gasbuddy.com/station/26758"
     },
@@ -71,7 +71,7 @@
     },
     {
       "name": "Lukoil",
-      "price": "$3.49",
+      "price": "$3.39",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/lukoil.png",
       "url": "https://www.gasbuddy.com/station/7072"
     },
@@ -82,12 +82,6 @@
       "url": "https://www.gasbuddy.com/station/19659"
     },
     {
-      "name": "Wawa",
-      "price": "$3.55",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
-      "url": "https://www.gasbuddy.com/station/67982"
-    },
-    {
       "name": "Sheetz",
       "price": "$3.55",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/sheetz.png",
@@ -95,7 +89,7 @@
     },
     {
       "name": "Wawa",
-      "price": "$3.59",
+      "price": "$3.57",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
       "url": "https://www.gasbuddy.com/station/75991"
     },
@@ -110,6 +104,12 @@
       "price": "$3.69",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
       "url": "https://www.gasbuddy.com/station/210827"
+    },
+    {
+      "name": "Wawa",
+      "price": "N/A",
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
+      "url": "https://www.gasbuddy.com/station/67982"
     }
   ]
 }
