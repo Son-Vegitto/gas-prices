@@ -1,5 +1,5 @@
 {
-  "updatedAt": "18-Dec-2026 07:18 PM",
+  "updatedAt": "19-Dec-2026 11:43 AM",
   "source": "GasBuddy",
   "isLiveData": true,
   "rows": [
@@ -14,12 +14,6 @@
       "price": "$3.29",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/lukoil.png",
       "url": "https://www.gasbuddy.com/station/7072"
-    },
-    {
-      "name": "Jacks",
-      "price": "$3.35",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/jacks.png",
-      "url": "https://www.gasbuddy.com/station/33030"
     },
     {
       "name": "Racetrack",
@@ -70,6 +64,12 @@
       "url": "https://www.gasbuddy.com/station/41828"
     },
     {
+      "name": "Gulf",
+      "price": "$3.39",
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/gulf.png",
+      "url": "https://www.gasbuddy.com/station/33011"
+    },
+    {
       "name": "Speedway",
       "price": "$3.55",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/speedway.png",
@@ -106,10 +106,10 @@
       "url": "https://www.gasbuddy.com/station/210827"
     },
     {
-      "name": "Gulf",
+      "name": "Jacks",
       "price": "N/A",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/gulf.png",
-      "url": "https://www.gasbuddy.com/station/33011"
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/jacks.png",
+      "url": "https://www.gasbuddy.com/station/33030"
     }
   ]
 }
