@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24-Dec-2026 07:55 PM",
+  "updatedAt": "25-Dec-2026 01:31 PM",
   "source": "GasBuddy",
   "isLiveData": true,
   "rows": [
@@ -28,10 +28,10 @@
       "url": "https://www.gasbuddy.com/station/33030"
     },
     {
-      "name": "Racetrack",
+      "name": "Raceway",
       "price": "$3.35",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/racetrack.png",
-      "url": "https://www.gasbuddy.com/station/26764"
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/raceway.png",
+      "url": "https://www.gasbuddy.com/station/33823"
     },
     {
       "name": "Racetrack",
@@ -44,12 +44,6 @@
       "price": "$3.35",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/gulf.png",
       "url": "https://www.gasbuddy.com/station/41828"
-    },
-    {
-      "name": "Raceway",
-      "price": "$3.39",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/raceway.png",
-      "url": "https://www.gasbuddy.com/station/208024"
     },
     {
       "name": "Speedway",
@@ -76,6 +70,12 @@
       "url": "https://www.gasbuddy.com/station/67982"
     },
     {
+      "name": "Gulf",
+      "price": "$3.55",
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/gulf.png",
+      "url": "https://www.gasbuddy.com/station/33011"
+    },
+    {
       "name": "Wawa",
       "price": "$3.57",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/wawa.png",
@@ -97,13 +97,13 @@
       "name": "Raceway",
       "price": "N/A",
       "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/raceway.png",
-      "url": "https://www.gasbuddy.com/station/33823"
+      "url": "https://www.gasbuddy.com/station/208024"
     },
     {
-      "name": "Gulf",
+      "name": "Racetrack",
       "price": "N/A",
-      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/gulf.png",
-      "url": "https://www.gasbuddy.com/station/33011"
+      "logo": "https://raw.githubusercontent.com/Son-Vegitto/gas-prices/main/logos/racetrack.png",
+      "url": "https://www.gasbuddy.com/station/26764"
     },
     {
       "name": "Jollys",
